@@ -38,6 +38,7 @@ MobileNetV2
 Transfer Learning
 
 📂 Project Workflow
+
 1️⃣ Data Collection
 Collected facial image datasets containing:
 Eyes Open
@@ -48,17 +49,15 @@ No Yawn
 2️⃣ Data Preprocessing
 
 Performed preprocessing techniques such as:
-
 Image resizing (224×224)
 Normalization
 Data augmentation
 Brightness adjustment
 Horizontal flipping
 Rotation and zoom
+
 3️⃣ Model Development
-
 Built two deep learning approaches:
-
 ✅ Custom CNN Model
 Feature extraction using convolution layers
 Classification of eye and mouth states
